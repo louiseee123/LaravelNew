@@ -11,7 +11,14 @@ class PostsController extends Controller
         $post = Posts::find($id);
         return response()->json($post);
     }
-    
+    public function deletePost($id)
+{
+    $item = Posts::findOrFail($id);
+    $item->delete();
+
+    return response()->json(['message' => 'Deleted successfully.']);
+}
+
     public function getAllPosts(){
 $posts = Posts::all();
 

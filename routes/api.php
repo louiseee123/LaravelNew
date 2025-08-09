@@ -13,3 +13,5 @@ Route::post('/post', [PostsController::class, 'createPost']);
 
 Route::post('/update/{id}', [PostsController::class, 'updatePost']);
 
+Route::delete('/delete/{id}', [PostsController::class, 'deletePost']);
+
